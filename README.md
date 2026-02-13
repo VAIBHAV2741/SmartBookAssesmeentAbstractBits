@@ -73,6 +73,8 @@ This project is licensed under nothing
 
 # Live Demo
 
+Open [(https://smart-bookmark-app-zeta-gray.vercel.app/)] 
+
 
 ---
 *Created with ❤️ by Vaibhav Sharma
