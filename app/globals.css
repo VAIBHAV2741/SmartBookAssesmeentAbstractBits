@@ -1,26 +1,89 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #131314;
+  --foreground: #e3e3e3;
+  --card: #1e1f20;
+  --card-foreground: #e3e3e3;
+  --primary: #4e95ff;
+  --secondary: #8ab4f8;
+  --accent: #d2e3fc;
+  --muted: #444746;
+  --gemini-gradient: linear-gradient(135deg, #1e1f20 0%, #131314 100%);
+  --mesh-gradient: radial-gradient(at 0% 0%, rgba(78, 149, 255, 0.15) 0, transparent 50%),
+                   radial-gradient(at 100% 0%, rgba(138, 180, 248, 0.1) 0, transparent 50%),
+                   radial-gradient(at 50% 100%, rgba(68, 71, 70, 0.1) 0, transparent 50%);
 }
 
-@theme inline {
+@theme {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-accent: var(--accent);
+  --color-muted: var(--muted);
+  --font-sans: var(--font-inter);
+  --font-display: var(--font-outfit);
 }
 
 body {
   background: var(--background);
+  background-image: var(--mesh-gradient);
+  background-attachment: fixed;
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  scroll-behavior: smooth;
+}
+
+.gemini-card {
+  background: var(--card);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 1.5rem;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.gemini-card:hover {
+  background: #242526;
+  border-color: rgba(78, 149, 255, 0.3);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+}
+
+.gemini-glass {
+  background: rgba(30, 31, 32, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.gemini-button {
+  @apply rounded-full px-6 py-2.5 font-medium transition-all duration-300 active:scale-95 text-center cursor-pointer;
+}
+
+.gemini-button-primary {
+  background: var(--primary);
+  color: #131314;
+}
+
+.gemini-button-primary:hover {
+  background: #7bb1ff;
+  box-shadow: 0 0 20px rgba(78, 149, 255, 0.4);
+}
+
+.gemini-button-secondary {
+  @apply bg-[#444746] hover:bg-[#5f6368] text-white;
+}
+
+.gemini-input {
+  @apply bg-[#1e1f20] border-2 border-transparent focus:border-[#4e95ff] rounded-2xl px-5 py-3 outline-none transition-all duration-300 w-full text-white placeholder-[#757575];
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
 }

@@ -1,36 +1,78 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 📘 SmartBook
 
-## Getting Started
+**SmartBook** is a modern, high-performance digital bookmarking application designed for intelligence and speed. Built with a sleek, Gemini-inspired aesthetic, it provides a seamless space to organize and access your favorite web destinations with realtime synchronization.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## ✨ Features
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- 🔐 **Secure Authentication**: Integrated with Google OAuth via Supabase for a frictionless login experience.
+- ⚡ **Realtime Sync**: Powered by Supabase Realtime (Postgres Changes), your bookmarks update instantly across all open tabs and devices.
+- 🎨 **Premium UI/UX**: A state-of-the-art interface featuring glassmorphism, smooth animations, and a tailored dark mode for a premium feel.
+- 📱 **Fully Responsive**: Optimized for desktop, tablet, and mobile browsers.
+- 🚀 **Performance Optimized**: Built on Next.js 15+ with React 19 for blazing-fast load times and smooth transitions.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🛠️ Tech Stack
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Framework**: [Next.js](https://nextjs.org/) (App Router)
+- **Library**: [React 19](https://react.dev/)
+- **Database & Auth**: [Supabase](https://supabase.com/)
+- **Styling**: [Tailwind CSS 4](https://tailwindcss.com/)
+- **Language**: [TypeScript](https://www.typescriptlang.org/)
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## 🚀 Getting Started
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Prerequisites
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Node.js 18.x or later
+- A Supabase project
 
-## Deploy on Vercel
+### Installation
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. **Clone the repository**:
+   ```bash
+   git clone <repository-url>
+   cd smart-bookmark-app
+   ```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+2. **Install dependencies**:
+   ```bash
+   npm install
+   ```
+
+3. **Environment Setup**:
+   Create a `.env.local` file in the root directory and add your Supabase credentials:
+   ```env
+   NEXT_PUBLIC_SUPABASE_URL=your_supabase_url
+   NEXT_PUBLIC_SUPABASE_ANON_KEY=your_supabase_anon_key
+   ```
+
+4. **Run the development server**:
+   ```bash
+   npm run dev
+   ```
+
+Open [http://localhost:3000](http://localhost:3000) to see your app in action.
+
+---
+
+## 📂 Project Structure
+
+- `app/`: Next.js App Router components and pages.
+- `lib/`: Utility functions and shared libraries (e.g., Supabase client).
+- `public/`: Static assets and icons.
+- `globals.css`: Core design system and Tailwind overrides.
+
+---
+
+## 📜 License
+
+This project is licensed under nothing
+
+# Live Demo
+
+
+---
+*Created with ❤️ by Vaibhav Sharma
